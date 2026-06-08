@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sobre nosotros - ODS 2</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: linear-gradient(to bottom, #fef9f4, #ffffff);
+    animation: fadeIn 1s ease;
+}
+
+/* ANIMACIÓN ENTRADA */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* NAV */
+nav {
+    background: #2e7d32;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc80;
+}
+
+/* TÍTULO */
+h1 {
+    text-align: center;
+    color: #2e7d32;
+    margin-top: 30px;
+    animation: slideDown 1s ease;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* TEXTO */
+p {
+    text-align: center;
+    width: 80%;
+    margin: 0 auto 20px;
+    line-height: 1.6;
+}
+
+/* CONTENEDOR EQUIPO */
+.equipo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 90%;
+    margin: 30px auto;
+}
+
+/* TARJETAS */
+.card {
+    background: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    animation: aparecer 0.8s ease;
+}
+
+/* ANIMACIÓN TARJETAS */
+@keyframes aparecer {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.card:hover {
+    transform: scale(1.08);
+    background: #e8f5e9;
+}
+
+/* ICONO OPCIONAL */
+.card h3::before {
+    content: "👤 ";
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="ods.html">ODS</a>
+    <a href="nosotros.html">Sobre nosotros</a>
+    <a href="acerca.html">Acerca de</a>
+    <a href="blog.html">Blog</a>
+</nav>
+
+<h1>Sobre nosotros</h1>
+
+<p>
+Somos un equipo comprometido con la difusión de los <strong>Objetivos de Desarrollo Sostenible (ODS)</strong>
+y la concienciación sobre el problema del hambre en el mundo.
+</p>
+
+<div class="equipo">
+
+    <div class="card">
+        <h3>Sonny Anthony Ramirez Ramirez</h3>
+    </div>
+
+    <div class="card">
+        <h3>Jesus Gabriel Garcia Plaza</h3>
+    </div>
+
+    <div class="card">
+        <h3>Mayrelin Pollet Rodriguez Sanchez</h3>
+    </div>
+
+    <div class="card">
+        <h3>Alejandro Mercado Silva</h3>
+    </div>
+
+    <div class="card">
+        <h3>Leonardo Khotan Renteria Garcia</h3>
+    </div>
+
+</div>
+
+</body>
+</html>
